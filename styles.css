@@ -113,9 +113,18 @@ section.light{background:radial-gradient(#F2DED5,var(--blush))}
 .gallery-lightbox{width:min(96vw,1200px);height:min(94vh,1200px);height:min(94dvh,1200px);max-width:none;max-height:none;margin:auto;padding:54px 12px 12px;overflow:hidden;border:2px solid var(--gold);background:#3B0917;color:var(--cream)}
 .gallery-lightbox::backdrop{background:#1A0A11E8}
 #gallery-lightbox-image{display:block;width:100%;height:100%;object-fit:contain}
+.dance-card{background:#F8EEE8}
+.dance-image{object-fit:contain}
 .portrait-card{background:var(--blush)}
 .portrait-card::after{position:absolute;inset:1.5%;z-index:1;border:1.5px solid var(--gold);content:"";pointer-events:none}
 .portrait-photo{object-fit:contain}
+.portrait-copy{position:absolute;top:3%;left:8%;z-index:2;width:84%;text-align:center;color:var(--wine);text-shadow:0 1px 3px #F8EEE8}
+.portrait-title{font-family:'Brush Script MT','Segoe Script','URW Chancery L',cursive;font-size:clamp(28px,7vw,38px);font-style:italic;font-weight:400;line-height:1.1}
+.portrait-caption{position:relative;z-index:2;text-align:center;color:var(--wine);text-shadow:0 1px 3px #F8EEE8}
+.portrait-date{margin-top:4px;font-size:clamp(14px,3.5vw,18px)}
+.portrait-credit{margin-top:7px;font-size:clamp(12px,3.2vw,15px)}
+.portrait-credit a{color:var(--wine);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+.portrait-credit a:hover,.portrait-credit a:focus-visible{color:#53202D}
 .lightbox-close{position:absolute;top:8px;right:8px;z-index:1;width:40px;height:40px;border:1px solid var(--gold);border-radius:50%;background:var(--wine);color:var(--cream);font-size:28px;line-height:1;cursor:pointer}
 .mom-card::before{position:absolute;z-index:1;top:39%;left:16%;width:68%;height:5%;content:"";background-image:url("assets/p5-bg.webp");background-size:147.059% 2000%;background-position:50% 53.5%;background-repeat:no-repeat;pointer-events:none}
 .companions-divider-cleanup{position:absolute;z-index:1;top:50.8%;left:16%;width:68%;height:5%;background-image:url("assets/p5-bg.webp");background-size:147.059% 2000%;background-position:50% 48.4%;background-repeat:no-repeat;pointer-events:none}
