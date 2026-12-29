@@ -113,8 +113,23 @@ section.light{background:radial-gradient(#F2DED5,var(--blush))}
 .gallery-lightbox{width:min(96vw,1200px);height:min(94vh,1200px);height:min(94dvh,1200px);max-width:none;max-height:none;margin:auto;padding:54px 12px 12px;overflow:hidden;border:2px solid var(--gold);background:#3B0917;color:var(--cream)}
 .gallery-lightbox::backdrop{background:#1A0A11E8}
 #gallery-lightbox-image{display:block;width:100%;height:100%;object-fit:contain}
-.dance-card{background:#F8EEE8}
-.dance-image{object-fit:contain}
+.dance-card{isolation:isolate;border:1px solid var(--gold);border-radius:7px;background:radial-gradient(ellipse at 50% 0,#FFFDF7 0,#F7ECDE 58%,#EEDCC8 100%);box-shadow:0 16px 36px #3F17246B,0 0 0 5px #F8EEE8CC,0 0 0 7px #AE815466}
+.dance-card::before{position:absolute;inset:2.5%;z-index:1;border:1px solid var(--gold);outline:1px solid #BA83836B;outline-offset:4px;box-shadow:inset 0 0 20px #3F17241A;content:"";pointer-events:none}
+.dance-card::after{position:absolute;inset:3.5%;z-index:1;background:radial-gradient(circle at center,var(--gold) 0 2px,transparent 3px) left top/10px 10px no-repeat,radial-gradient(circle at center,var(--gold) 0 2px,transparent 3px) right top/10px 10px no-repeat,radial-gradient(circle at center,var(--gold) 0 2px,transparent 3px) left bottom/10px 10px no-repeat,radial-gradient(circle at center,var(--gold) 0 2px,transparent 3px) right bottom/10px 10px no-repeat;content:"";pointer-events:none}
+.dance-content{position:absolute;inset:6%;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(8px,1.6vh,17px);text-align:center;color:var(--wine)}
+.dance-flourish{color:var(--gold);font-size:clamp(14px,2.4vw,22px);line-height:1}
+.dance-heading{width:100%}
+.dance-title{color:var(--rose);font-family:'Brush Script MT','Segoe Script','URW Chancery L',cursive;font-size:clamp(34px,7.5vw,60px);font-weight:400;font-style:italic;line-height:1}
+.dance-location{margin-top:7px;color:var(--wine);font-size:clamp(9px,1.8vw,15px);letter-spacing:.22em;text-transform:uppercase}
+.dance-date{margin-top:5px;color:#704A3F;font-size:clamp(13px,2vw,18px)}
+.dance-message{color:#53202D;font-size:clamp(14px,2.5vw,21px);font-style:italic;line-height:1.4}
+.dance-live-label{color:#704A3F;font-size:clamp(9px,1.5vw,13px);letter-spacing:.34em;text-transform:uppercase}
+.dance-band{margin-top:2px;color:var(--rose);font-family:'Brush Script MT','Segoe Script','URW Chancery L',cursive;font-size:clamp(27px,5.4vw,43px);font-weight:400;font-style:italic;line-height:1.05;text-shadow:0 2px 3px #722A3C1A}
+.dance-services{display:grid;width:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(7px,1.2vw,12px)}
+.dance-service{min-width:0;min-height:clamp(48px,7.2vh,66px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:7px 5px;border:1px solid #BA8383;border-radius:999px;background:linear-gradient(145deg,#FFFCF7,#F8EEE8);box-shadow:0 4px 10px #3F17241F,inset 0 1px 0 #FFFFFF;transition:transform .2s,box-shadow .2s}
+.dance-service:hover{transform:translateY(-2px);box-shadow:0 7px 14px #3F172433,inset 0 1px 0 #FFFFFF}
+.dance-service span{color:#704A3F;font-size:clamp(8px,1.3vw,12px);letter-spacing:.16em;text-transform:uppercase}
+.dance-service strong{color:var(--wine);font-size:clamp(14px,2vw,20px);font-weight:400;line-height:1.1}
 .portrait-card{background:var(--blush)}
 .portrait-card::after{position:absolute;inset:1.5%;z-index:1;border:1.5px solid var(--gold);content:"";pointer-events:none}
 .portrait-photo{object-fit:contain}
@@ -151,9 +166,24 @@ section.light{background:radial-gradient(#F2DED5,var(--blush))}
 .dress-swatch{display:block;width:clamp(56px,15vw,64px);height:clamp(56px,15vw,64px);margin:6px auto 0;border:3px solid var(--gold);border-radius:50%;background:linear-gradient(135deg,#E8D3BC 0 48%,#B76E79 50% 100%);box-shadow:inset 0 0 0 2px #F8EEE8B3,0 3px 10px #3F17244D}
 @media (max-width:380px){
   .gallery-viewport{left:10%;width:80%}
+  .dance-content{gap:clamp(5px,1.2vh,10px)}
 }
 @media (max-width:600px){
-  section{height:auto;min-height:0;padding:56px 0 12px;gap:8px}
+  section{height:auto;min-height:100vh;min-height:100svh;padding:56px 0 12px;gap:8px}
+  .card{width:min(100vw,calc((100vh - 124px)*var(--r)));width:min(100vw,calc((100svh - 124px)*var(--r)))}
+}
+@media (max-height:520px){
+  .dance-content{gap:clamp(3px,1.2vh,7px)}
+  .dance-title{font-size:clamp(22px,5vh,32px)}
+  .dance-location{margin-top:2px;font-size:9px;letter-spacing:.14em}
+  .dance-date{margin-top:2px;font-size:12px}
+  .dance-message{font-size:clamp(11px,2.8vh,14px);line-height:1.2}
+  .dance-live-label{font-size:8px}
+  .dance-band{font-size:clamp(20px,5vh,30px)}
+  .dance-services{gap:4px}
+  .dance-service{min-height:40px;padding:4px}
+  .dance-service span{font-size:8px;letter-spacing:.08em}
+  .dance-service strong{font-size:13px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
