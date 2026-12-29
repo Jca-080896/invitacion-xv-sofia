@@ -113,6 +113,8 @@ section.light{background:radial-gradient(#F2DED5,var(--blush))}
 .gallery-lightbox{width:min(96vw,1200px);height:min(94vh,1200px);height:min(94dvh,1200px);max-width:none;max-height:none;margin:auto;padding:54px 12px 12px;overflow:hidden;border:2px solid var(--gold);background:#3B0917;color:var(--cream)}
 .gallery-lightbox::backdrop{background:#1A0A11E8}
 #gallery-lightbox-image{display:block;width:100%;height:100%;object-fit:contain}
+.dance-card{background:#F8EEE8}
+.dance-image{object-fit:contain}
 .portrait-card{background:var(--blush)}
 .portrait-card::after{position:absolute;inset:1.5%;z-index:1;border:1.5px solid var(--gold);content:"";pointer-events:none}
 .portrait-photo{object-fit:contain}
