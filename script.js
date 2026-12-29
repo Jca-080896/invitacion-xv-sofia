@@ -4,6 +4,10 @@ const song=$('song');
 const music=$('music');
 const mediaStatus=$('media-status');
 
+if(location.protocol==='file:'){
+  song.src='https://raw.githubusercontent.com/Jca-080896/invitacion-xv-sofia/main/assets/cancion.mp3';
+}
+
 $('open').addEventListener('click',()=>{
   $('cover').classList.add('opening');
   music.hidden=false;
