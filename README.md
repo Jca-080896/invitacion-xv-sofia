@@ -8,4 +8,4 @@ Agrega las imágenes a `assets/galeria` y sus nombres a `assets/galeria/lista.js
 
 ## Música
 
-Los MP3 no se incluyen en este repositorio. Si cuentas con un archivo de audio autorizado para usar, colócalo localmente en `assets/cancion.mp3`. Los archivos MP3 de `assets` están excluidos de Git.
+La invitación reproduce `assets/cancion.mp3`. Los demás archivos MP3 de `assets` están excluidos de Git.
